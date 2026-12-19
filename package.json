@@ -1,0 +1,58 @@
+{
+  "name": "pi-working-activity",
+  "version": "1.10.0",
+  "description": "Live working line for AGH agents: playful bilingual phrases, running tool and elapsed time, a compact context/todo/job HUD, frame presets and persisted settings.",
+  "type": "module",
+  "license": "MIT",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "lib",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "keywords": [
+    "agh-plugin",
+    "working-indicator",
+    "status-line",
+    "activity",
+    "spinner"
+  ],
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "id": "ext:pi-working-activity/main",
+        "inject": [
+          "tools",
+          "skills",
+          "projections"
+        ],
+        "capabilities": {
+          "projections": [
+            {
+              "name": "working.activity",
+              "inputEventTypes": [
+                "session/start",
+                "turn/start",
+                "turn/end",
+                "tool/call",
+                "tool/result"
+              ],
+              "maxStateBytes": 8192
+            }
+          ]
+        }
+      }
+    ],
+    "provides": [
+      "tool",
+      "skills"
+    ]
+  }
+}

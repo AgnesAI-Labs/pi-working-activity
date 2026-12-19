@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "pi-working-activity",
+  "version": "1.10.0",
+  "canonicalId": "npm:pi-working-activity@1.10.0",
+  "originRepo": "ccch1mneyyy/working-activity",
+  "sourceDigest": "sha256:51432272b6eee80df85513013ed4da5eb3a14bc4a6217d1d6455cf4869a945b2",
+  "candidateDigest": "sha256:68f8fb90ef25684f096e049400788a3596d599dfe056c4053e73aca44aede413",
+  "updatedAt": "2026-12-19T12:03:29.765Z"
+}
